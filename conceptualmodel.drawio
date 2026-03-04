@@ -1,0 +1,33 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.6.0">
+  <diagram name="Page-1" id="typXQtzobgRXStzPfDbm">
+    <mxGraphModel dx="1042" dy="675" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Co-FJ7sP6My51bzT6xBH-9" edge="1" parent="1" source="Co-FJ7sP6My51bzT6xBH-11" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmandOne;startArrow=ERmandOne;rounded=0;startSize=8;endSize=8;curved=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="Co-FJ7sP6My51bzT6xBH-13" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="270" y="140" as="sourcePoint" />
+            <mxPoint x="400" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Co-FJ7sP6My51bzT6xBH-14" connectable="0" parent="Co-FJ7sP6My51bzT6xBH-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="&lt;font&gt;has&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0764" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Co-FJ7sP6My51bzT6xBH-10" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="User" vertex="1">
+          <mxGeometry height="130" width="200" x="60" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="Co-FJ7sP6My51bzT6xBH-11" parent="Co-FJ7sP6My51bzT6xBH-10" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+firstName&lt;br&gt;+lastName&lt;br&gt;+email&lt;div&gt;+password&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Co-FJ7sP6My51bzT6xBH-12" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Role" vertex="1">
+          <mxGeometry height="100" width="200" x="450" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="Co-FJ7sP6My51bzT6xBH-13" parent="Co-FJ7sP6My51bzT6xBH-12" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+name&lt;br&gt;+permissions&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="200" y="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
